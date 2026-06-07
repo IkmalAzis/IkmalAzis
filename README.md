@@ -31,10 +31,6 @@ out. Real-time head-direction tracking with MediaPipe FaceMesh, combo scoring, a
 
 **BSc (Hons) Software Engineering** — Universiti Tenaga Nasional (UNITEN), 2026
 
-## 📊 GitHub Stats
-
-![Ikmal's GitHub stats](https://github-readme-stats.vercel.app/api?username=IkmalAzis&show_icons=true&theme=default)
-
 ---
 
 *Open to software engineering opportunities — let's build something useful.*
